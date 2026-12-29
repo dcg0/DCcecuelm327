@@ -19,3 +19,4 @@
 El proyecto requiere JDK 17 y el submódulo del framework de plugins. Clona con `--recurse-submodules` y ejecuta `./gradlew build` para compilar y ejecutar las pruebas.
 
 ## © 2026 DCtune
+> **Nota:** el `.gitignore` de este repositorio sigue el estándar universal de DC-LAB, adaptado a este proyecto conservando sus reglas específicas.
